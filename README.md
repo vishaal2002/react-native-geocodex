@@ -27,6 +27,7 @@ async function example() {
 }
 
 example();
+```
 
 ## Support
 
